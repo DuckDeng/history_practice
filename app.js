@@ -109,8 +109,8 @@
   /* ---------------- 首页 ---------------- */
   function renderHome() {
     var total = BANK.length;
-    var seen = Object.keys(store.stats.seen).length;
-    var right = Object.keys(store.stats.right).filter(function (k) { return store.stats.right[k]; }).length;
+    var seen = Object.keys(store.stats.seen).filter(function (id) { return !!byId[id]; }).length;
+    var right = Object.keys(store.stats.right).filter(function (id) { return !!byId[id] && store.stats.right[id]; }).length;
     var acc = seen ? Math.round(right / seen * 100) + '%' : '—';
     var wrongCount = store.wrong.filter(function (id) { return !!byId[id]; }).length;
 
@@ -125,10 +125,12 @@
     /* 继续上次 */
     var box = $('resume-box');
     var s = store.session;
-    if (s && s.ids && s.ids.length && s.idx < s.ids.length) {
+    var sIds = (s && s.ids) ? s.ids.filter(function (id) { return !!byId[id]; }) : [];
+    if (s && sIds.length && s.idx < sIds.length) {
+      var sIdx = Math.min(s.idx, sIds.length - 1);
       box.innerHTML =
         '<div class="resume-box">' +
-          '<div class="resume-text"><b>' + esc(s.title) + '</b>进度：第 ' + (s.idx + 1) + ' / ' + s.ids.length + ' 题 · 已得 ' + s.score + ' 分</div>' +
+          '<div class="resume-text"><b>' + esc(s.title) + '</b>进度：第 ' + (sIdx + 1) + ' / ' + sIds.length + ' 题 · 已得 ' + s.score + ' 分</div>' +
           '<button id="btn-resume">继续</button>' +
           '<button class="resume-close" id="btn-drop-session" aria-label="放弃">×</button>' +
         '</div>';
@@ -191,10 +193,22 @@
   function resumeSession() {
     var s = store.session;
     if (!s || !s.ids || !s.ids.length) { toast('没有可恢复的练习'); return; }
+    /* 题库合并后可能已移除部分旧题，恢复时过滤掉失效题号 */
+    var validIds = s.ids.filter(function (id) { return !!byId[id]; });
+    if (!validIds.length) {
+      store.session = null; saveStore(); renderHome();
+      toast('上次的练习已结束，请重新选择');
+      return;
+    }
+    var results = {};
+    Object.keys(s.results || {}).forEach(function (id) { if (byId[id]) results[id] = s.results[id]; });
+    var answered = 0, score = 0;
+    Object.keys(results).forEach(function (id) { answered++; if (results[id].correct) score++; });
+    var idx = Math.min(s.idx || 0, validIds.length - 1);
     state = {
-      mode: s.mode, title: s.title, ids: s.ids, baseIds: s.baseIds || s.ids,
-      idx: s.idx || 0, results: s.results || {}, score: s.score || 0,
-      answered: s.answered || 0, startTs: s.startTs || Date.now(), done: false, picked: []
+      mode: s.mode, title: s.title, ids: validIds, baseIds: (s.baseIds || validIds).filter(function (id) { return !!byId[id]; }),
+      idx: idx, results: results, score: score,
+      answered: answered, startTs: s.startTs || Date.now(), done: false, picked: []
     };
     showScreen('quiz');
     renderQuestion();

@@ -1,0 +1,612 @@
+[
+ {
+  "removed": "154498-280",
+  "kept": "154498-6",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "林则徐是近代中国睁眼看世界的第一人。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "近代中国睁眼看世界的第一人是（）。"
+ },
+ {
+  "removed": "154498-258",
+  "kept": "154498-10",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "中国是世界上少有的历史文化从未间断，一直延续至今的国家。",
+  "kept_type": "single",
+  "kept_answer": "C",
+  "kept_stem": "（）是世界上少有的历史文化从未间断、一直延续至今的国家。"
+ },
+ {
+  "removed": "154499-38",
+  "kept": "154498-27",
+  "removed_type": "single",
+  "removed_answer": "D",
+  "removed_stem": "1901年（）的签订，标志着以慈禧太后为首的清政府已经彻底放弃了抵抗外国侵略者的念头，甘当“洋人的朝廷”。",
+  "kept_type": "single",
+  "kept_answer": "C",
+  "kept_stem": "1901年（）的签订，标志着以慈禧太后为首的清政府已经彻底放弃了抵抗外国侵略者的念头，甘当“洋人的朝廷”。"
+ },
+ {
+  "removed": "154498-234",
+  "kept": "154498-33",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "1842年，英国强迫清政府签订《南京条约》，把香港岛割让给英国。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "1842年，英国强迫清政府签订（），把香港岛割让给英国，破坏了中国的主权和领土完整。"
+ },
+ {
+  "removed": "154498-259",
+  "kept": "154498-37",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "资本-帝国主义列强对中国的侵略，首先和主要的是进行军事侵略。",
+  "kept_type": "single",
+  "kept_answer": "C",
+  "kept_stem": "资本-帝国主义列强对中国的侵略，首先和主要的是进行（）。"
+ },
+ {
+  "removed": "154498-260",
+  "kept": "154498-37",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "资本-帝国主义列强对中国的侵略，首先和主要的是进行经济侵略。",
+  "kept_type": "single",
+  "kept_answer": "C",
+  "kept_stem": "资本-帝国主义列强对中国的侵略，首先和主要的是进行（）。"
+ },
+ {
+  "removed": "154498-257",
+  "kept": "154498-47",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "通过侵华战争，帝国主义列强还获得了在中国领土上驻兵的特权。",
+  "kept_type": "single",
+  "kept_answer": "D",
+  "kept_stem": "（）签订之后，帝国主义列强获得在中国领土上驻兵的特权。"
+ },
+ {
+  "removed": "154498-278",
+  "kept": "154498-61",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "1887年，葡萄牙胁迫清政府订立《中葡和好通商条约》允许葡萄牙“永居管理澳门”。",
+  "kept_type": "single",
+  "kept_answer": "C",
+  "kept_stem": "1887年，葡萄牙胁迫清政府订立《中葡和好通商条约》，允许葡萄牙永居管理（）。"
+ },
+ {
+  "removed": "154498-272",
+  "kept": "154498-63",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "鸦片战争前，清政府实行闭关政策，只允许外国商人在广州一地贸易，而且必须经过官方指定的公行即“十三行”进行。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "鸦片战争前，清政府实行（），只允许外国商人在广州一地贸易。"
+ },
+ {
+  "removed": "154498-214",
+  "kept": "154498-64",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "三元里人民的抗英斗争是中国近代史上中国人民第一次大规模的反侵略武装斗争。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "中国近代史上中国人民第一次大规模的反侵略武装斗争是（）。"
+ },
+ {
+  "removed": "154498-261",
+  "kept": "154498-73",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "洋务运动时期，为了培养通晓洋务的人才，洋务派开办了一批新式学堂，派出了最早的官派留学生，标志着中国近代教育的开始。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "（）时期，为了培养通晓洋务的人才，清政府开办了一批新式学堂，派出了最早的官派留学生，这是中国近代教育的开始。"
+ },
+ {
+  "removed": "154498-238",
+  "kept": "154498-110",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "洋务运动是在19世纪60年代初第二次鸦片战争结束后，在清政府镇压太平天国起义与捻军起义的过程中兴起的。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "洋务运动开展于（），是在清政府镇压太平天国起义与捻军起义的过程中兴起的。"
+ },
+ {
+  "removed": "154498-207",
+  "kept": "154498-253",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "魏源在《校邠庐抗议》中提出了“师夷长技以制夷”的思想。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "魏源在《海国图志》一书中提出了“师夷长技以制夷”的思想。"
+ },
+ {
+  "removed": "154498-246",
+  "kept": "154498-270",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "洋务派兴办洋务新政是为了使中国朝着独立的资本主义方向发展。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "洋务派兴办洋务新政，主要是为了维护封建统治，并不是要使中国朝着独立的资本主义方向发展。"
+ },
+ {
+  "removed": "154498-283",
+  "kept": "154498-145",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "洋务运动提出“自强”“求富”的主张，客观上促进了中国早期工业化和民族资本主义的发展。",
+  "kept_type": "multi",
+  "kept_answer": "AC",
+  "kept_stem": "洋务派提出（）的主张，在客观上对中国的早期工业和民族资本主义的发展起了某些促进作用。"
+ },
+ {
+  "removed": "154499-251",
+  "kept": "154499-11",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "1912年2月12日，清帝被迫退位，在中国延续了两千多年的封建君主专制制度终于覆灭。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "（）年2月12日，清帝被迫退位，在中国延续了两千多年的封建君主专制制度终于覆灭。"
+ },
+ {
+  "removed": "154499-221",
+  "kept": "154499-44",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "中国的资产阶级民主革命是以孙中山为代表的资产阶级革命派首先发动的。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "中国的资产阶级民主革命是以（）为代表的资产阶级革命派首先发动的，其骨干是一批资产阶级、小资产阶级知识分子。"
+ },
+ {
+  "removed": "154499-242",
+  "kept": "154499-44",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "资产阶级革命派的骨干是一批资产阶级、小资产阶级知识分子。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "中国的资产阶级民主革命是以（）为代表的资产阶级革命派首先发动的，其骨干是一批资产阶级、小资产阶级知识分子。"
+ },
+ {
+  "removed": "154499-250",
+  "kept": "154499-46",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "民族革命是扫除“恶劣政治的根本”，这就把斗争矛头直接指向集国内民族压迫与封建专制统治于一身的清政府。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "民权主义是实行政治革命，即\"扫清恶劣政治的根本\"，这就将斗争矛头直接指向集国内民族压迫与封建专制统治于一身的（）。"
+ },
+ {
+  "removed": "154499-234",
+  "kept": "154499-170",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "1905年8月20日，孙中山和黄兴、宋教仁等人以兴中会和华兴会为基础，在日本东京成立中国同盟会。",
+  "kept_type": "multi",
+  "kept_answer": "ABD",
+  "kept_stem": "1905年8月20日，孙中山和黄兴、宋教仁等人以兴中会和华兴会为基础，在日本东京成立中国同盟会，关于中国同盟会，下列选项说法正确的是（）。"
+ },
+ {
+  "removed": "154499-232",
+  "kept": "154499-254",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "中国共产党第一次全国代表大会提出了反帝反封建的民主革命纲领。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "中共二大第一次明确提出了反帝反封建的民主革命纲领。"
+ },
+ {
+  "removed": "154499-223",
+  "kept": "154499-229",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "五四前的新文化运动提倡民主和科学，其中，“民主”既是指资产阶级民主主义制度，也是指资产阶级民主主义思想。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "新文化运动倡导民主和科学，这里的民主是指资产阶级的民主制度和民主思想。"
+ },
+ {
+  "removed": "154499-86",
+  "kept": "154499-134",
+  "removed_type": "single",
+  "removed_answer": "A",
+  "removed_stem": "1924年1月，中国国民党第一次代表大会事实上确认了联俄、联共、扶助（）的三大革命政策。",
+  "kept_type": "multi",
+  "kept_answer": "ABD",
+  "kept_stem": "1924年1月，中国国民党第一次全国代表大会由孙中山主持在广州举行，此次大会确定的三大革命政策是（）。"
+ },
+ {
+  "removed": "154500-107",
+  "kept": "154500-99",
+  "removed_type": "single",
+  "removed_answer": "A",
+  "removed_stem": "反对（）以整顿学风，是整风运动最主要的任务。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "整风运动最主要的任务是（）。"
+ },
+ {
+  "removed": "154500-191",
+  "kept": "154500-99",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "反对主观主义以整顿学风，是整风运动最主要的任务。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "整风运动最主要的任务是（）。"
+ },
+ {
+  "removed": "154500-188",
+  "kept": "154500-105",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "每年的9月2日是中国人民抗日战争胜利纪念日。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "中国人民抗日战争胜利纪念日是（）。"
+ },
+ {
+  "removed": "154500-228",
+  "kept": "154500-115",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "瓦窑堡会议制定了抗日救国十大纲领。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "制定了“抗日救国十大纲领”的会议是（）。"
+ },
+ {
+  "removed": "154500-219",
+  "kept": "154500-116",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "在六届六中全会上，毛泽东明确提出“马克思主义的中国化”命题。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "在（）上，毛泽东明确提出“马克思主义的中国化”命题。"
+ },
+ {
+  "removed": "154500-190",
+  "kept": "154500-186",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "三湾改编确立了“思想建党、政治建军”原则。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "古田会议确立了思想建党、政治建军的原则。"
+ },
+ {
+  "removed": "154500-212",
+  "kept": "154500-195",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "一二九运动标志着中国人民抗日救亡运动新高潮的到来。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "一二九运动促进了中华民族的觉醒，标志着中国人民抗日救亡运动新高潮的到来。"
+ },
+ {
+  "removed": "154500-203",
+  "kept": "154500-234",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "全民族抗战是中国人民抗日战争胜利的决定因素。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "以爱国主义为核心的民族精神是中国人民抗日战争胜利的决定因素。"
+ },
+ {
+  "removed": "154500-229",
+  "kept": "154500-3",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "1927年8月1日南昌起义，打响了武装反抗国民党反动派的第一枪。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "打响武装反抗国民党反动派的第一枪的事件是（）。"
+ },
+ {
+  "removed": "154500-256",
+  "kept": "154500-3",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "南昌起义打响了武装反抗国民党反动派的第一枪，揭开了土地革命战争的序幕。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "打响武装反抗国民党反动派的第一枪的事件是（）。"
+ },
+ {
+  "removed": "154500-255",
+  "kept": "154500-252",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "大革命失败后，国民党代表的是大地主、大资产阶级的利益。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "大革命失败以后，国民党代表的是大地主、大资产阶级的利益，同北洋军阀的统治没有本质的区别。"
+ },
+ {
+  "removed": "154500-185",
+  "kept": "154500-247",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "1931年7月，蒋介石已经提出了“攘外必先安内”的方针。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "国民党政府对日本的侵略采取妥协退让的方针，1931年7月，蒋介石已提出“攘外必先安内”的方针。"
+ },
+ {
+  "removed": "154500-143",
+  "kept": "154500-145",
+  "removed_type": "multi",
+  "removed_answer": "AB",
+  "removed_stem": "红军反“围剿”战争的胜利和革命根据地的发展，与土地革命的开展密切相关。1931年2月，毛泽东和邓子恢等一起制定了土地革命中的阶级路线和土地分配方法：坚定地依靠（），联合中农，限制富农，保护中小工商业者，消灭地主阶级；以乡为单位，按人口平分土地，在原耕地的基础上，实行抽多补少、抽肥补瘦。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "红军反“围剿”战争的胜利和革命根据地的发展，与土地革命的开展密切相关。下列选项中，属于1931年毛泽东和邓子恢等一起制定的土地革命中的阶级路线和土地分配方法的内容的是（ ）。"
+ },
+ {
+  "removed": "154500-238",
+  "kept": "154500-231",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "遵义会议开始确立了以毛泽东为主要代表的马克思主义正确路线在党中央的领导地位。",
+  "kept_type": "judge",
+  "kept_answer": "true",
+  "kept_stem": "遵义会议事实上确立了毛泽东在党中央的领导地位。"
+ },
+ {
+  "removed": "154501-151",
+  "kept": "154501-15",
+  "removed_type": "multi",
+  "removed_answer": "BC",
+  "removed_stem": "1947年10月10日，中国人民解放军总部发表宣言，正式提出（）的口号，极大鼓舞了解放军全体指战员和全国人民的斗志。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "1947年10月10日，中国人民解放军总部发表宣言，提出的口号是（），极大鼓舞了解放军全体指战员和全国人民的斗志。"
+ },
+ {
+  "removed": "154501-171",
+  "kept": "154501-24",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "1946年6月至1947年6月，人民军队处于战略防御阶段。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "1946年6月至1947年6月，人民军队处于（）阶段。"
+ },
+ {
+  "removed": "154501-59",
+  "kept": "154501-132",
+  "removed_type": "single",
+  "removed_answer": "A",
+  "removed_stem": "1958年，中共八大二次会议通过的社会主义建设总路线，是（ ）、力争上游、多快好省地建设社会主义。",
+  "kept_type": "multi",
+  "kept_answer": "ABC",
+  "kept_stem": "1958年中共八大二次会议通过的社会主义建设总路线的表述是（）。"
+ },
+ {
+  "removed": "154501-201",
+  "kept": "154501-140",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "党在过渡时期的总路线概括起来就是“一化三改”。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "党在过渡时期的总路线是（）。"
+ },
+ {
+  "removed": "154501-174",
+  "kept": "154501-109",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "抗战胜利后的政治形势，总的来说，对中国人民实现建设新中国的目标是有利的。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "抗日战争胜利后，对中国人民实现建设新中国目标有利的政治形势包括（）。"
+ },
+ {
+  "removed": "154501-136",
+  "kept": "154501-85",
+  "removed_type": "multi",
+  "removed_answer": "AB",
+  "removed_stem": "毛泽东在《论十大关系》中指出，处理中国共产党与民主党派的关系，应坚持（）的方针。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "毛泽东在《论十大关系》提出处理共产党和民主党派关系的方针是（ ）。"
+ },
+ {
+  "removed": "154501-211",
+  "kept": "154501-69",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "社会主义改造是在生产力方面的一场伟大变革。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "社会主义改造是在（ ）方面由私有制到公有制的伟大变革。"
+ },
+ {
+  "removed": "154501-170",
+  "kept": "154501-38",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "解放战争的三大战役中，首先进行的是辽沈战役。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "解放战争时期的三大战役中率先打响的是（）。"
+ },
+ {
+  "removed": "154502-15",
+  "kept": "154502-6",
+  "removed_type": "single",
+  "removed_answer": "C",
+  "removed_stem": "标志着我国进入改革开放新时期的重要会议是（ ）。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "标志着中国进入改革开放和社会主义现代化建设的历史新时期的重要会议是（ ）。"
+ },
+ {
+  "removed": "154502-160",
+  "kept": "154502-28",
+  "removed_type": "multi",
+  "removed_answer": "ABC",
+  "removed_stem": "党的十一届三中全会的胜利召开，标志着中国共产党重新确立了马克思主义的（ ）。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "党的十一届三中全会的胜利召开，标志着中国共产党重新确立了马克思主义的思想路线、政治路线和（ ）。"
+ },
+ {
+  "removed": "154502-39",
+  "kept": "154502-129",
+  "removed_type": "single",
+  "removed_answer": "D",
+  "removed_stem": "社会主义精神文明建设的根本任务是培养“四有”公民。“四有”公民内容上不包括（）。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "社会主义精神文明建设的根本任务，是培养（）的社会主义公民。"
+ },
+ {
+  "removed": "154502-219",
+  "kept": "154502-53",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "党的十六届三中全会提出了坚持以人为本、全面协调可持续的科学发展观。",
+  "kept_type": "single",
+  "kept_answer": "C",
+  "kept_stem": "2003年10月，胡锦涛在党的（ ）上提出了坚持以人为本、全面协调可持续的科学发展观。"
+ },
+ {
+  "removed": "154502-248",
+  "kept": "154502-67",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "创新是引领发展的第一动力，是建设现代化经济体系的战略支撑。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "（ ）是引领发展的第一动力，是建设现代化经济体系的战略支撑。"
+ },
+ {
+  "removed": "154502-221",
+  "kept": "154502-88",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "党的十九大强调，从十九大到二十大，是“两个一百年”奋斗目标的历史交汇期。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "从（ ）到（ ），是“两个一百年”奋斗目标的历史交汇期。"
+ },
+ {
+  "removed": "154502-247",
+  "kept": "154502-98",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "中国特色社会主义进入了新时代，这是我国发展新的历史方位。",
+  "kept_type": "single",
+  "kept_answer": "D",
+  "kept_stem": "经过长期努力，中国特色社会主义进入了新时代，这是我国发展新的（）。"
+ },
+ {
+  "removed": "154502-216",
+  "kept": "154502-101",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "全面建成小康社会，最艰巨最繁重的任务在农村，特别是在贫困地区。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "全面建成小康社会，最艰巨最繁重的任务在（ ），特别是在贫困地区。"
+ },
+ {
+  "removed": "154502-56",
+  "kept": "154502-178",
+  "removed_type": "single",
+  "removed_answer": "D",
+  "removed_stem": "1980年设置的经济特区不包括（ ）。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "1980年，中央决定设立的经济特区是（ ）。"
+ },
+ {
+  "removed": "154502-214",
+  "kept": "154502-178",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "1980年5月，中共中央决定在深圳、珠海、汕头、福建设立经济特区。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "1980年，中央决定设立的经济特区是（ ）。"
+ },
+ {
+  "removed": "154502-206",
+  "kept": "154502-2",
+  "removed_type": "judge",
+  "removed_answer": "false",
+  "removed_stem": "我国经济体制改革首先在城市取得突破性进展。",
+  "kept_type": "single",
+  "kept_answer": "A",
+  "kept_stem": "党的十一届三中全会后，经济体制的改革首先在（ ）取得突破性的进展。"
+ },
+ {
+  "removed": "154502-134",
+  "kept": "154502-80",
+  "removed_type": "multi",
+  "removed_answer": "AB",
+  "removed_stem": "党的十九大指出，我国社会主要矛盾已经转化为（）和（）之间的矛盾。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "党的十九大报告指出，中国特色社会主义进入新时代，我国社会主要矛盾已经转化为（）。"
+ },
+ {
+  "removed": "154502-26",
+  "kept": "154502-163",
+  "removed_type": "single",
+  "removed_answer": "B",
+  "removed_stem": "邓小平南方谈话中对社会主义本质的概括是（）。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "1992年初，邓小平在南方谈话中指出，社会主义的本质是（ ）。"
+ },
+ {
+  "removed": "154502-244",
+  "kept": "154502-57",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "党的十四大指出，我国经济体制改革的目标是建立社会主义市场经济体制。",
+  "kept_type": "single",
+  "kept_answer": "B",
+  "kept_stem": "1992年党的十四大明确提出我国经济体制改革的目标是（）。"
+ },
+ {
+  "removed": "154502-202",
+  "kept": "154502-32",
+  "removed_type": "judge",
+  "removed_answer": "true",
+  "removed_stem": "标志着党和国家在指导思想上拨乱反正胜利完成的事件是《关于建国以来党的若干历史问题的决议》的通过。",
+  "kept_type": "single",
+  "kept_answer": "D",
+  "kept_stem": "（ ）标志着党和国家在指导思想上拨乱反正的胜利完成。"
+ },
+ {
+  "removed": "154502-166",
+  "kept": "154499-172",
+  "removed_type": "multi",
+  "removed_answer": "ABCD",
+  "removed_stem": "伟大建党精神是中国共产党的精神之源，它的精神内涵包括（）。",
+  "kept_type": "multi",
+  "kept_answer": "ABCD",
+  "kept_stem": "中国共产党的先驱们创建了中国共产党，形成了（）的伟大建党精神。"
+ }
+]
