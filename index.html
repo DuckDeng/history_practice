@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000096">
+<title>中国近现代史纲要 · 纲要复习刷题</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ 首页 ============ -->
+  <section id="screen-home" class="screen active">
+    <header class="hero">
+      <div class="hero-kicker">26秋《中国近现代史纲要》</div>
+      <h1>纲要复习 · 刷题</h1>
+      <p class="hero-sub">5 套复习题 · <span id="hero-total">1264</span> 题 · 选完即看答案与解析</p>
+    </header>
+    <main class="container">
+      <div class="stats" id="home-stats"></div>
+      <div id="resume-box"></div>
+
+      <div class="section-head">
+        <h2>按章节练习</h2>
+        <label class="switch">
+          <input type="checkbox" id="shuffle-toggle">
+          <span class="switch-track"></span>
+          <span class="switch-label">随机顺序</span>
+        </label>
+      </div>
+      <div class="chapter-grid" id="chapter-grid"></div>
+
+      <h2 class="mt">更多模式</h2>
+      <div class="mode-list">
+        <button class="mode-btn" id="btn-all">
+          <span class="mode-icon">📚</span>
+          <span class="mode-text"><b>全部题目</b><small>5 套试卷按顺序连做，共 <span id="all-count">1264</span> 题</small></span>
+          <span class="mode-arrow">›</span>
+        </button>
+        <button class="mode-btn" id="btn-wrong">
+          <span class="mode-icon">📕</span>
+          <span class="mode-text"><b>错题重做</b><small id="wrong-sub">暂无错题</small></span>
+          <span class="mode-arrow">›</span>
+        </button>
+      </div>
+
+      <div class="foot-actions">
+        <button class="link-btn" id="btn-reset">清空本机练习记录</button>
+        <p class="tip-text">记录仅保存在当前浏览器（localStorage），换设备或清理浏览器数据后不会同步。</p>
+      </div>
+    </main>
+  </section>
+
+  <!-- ============ 答题页 ============ -->
+  <section id="screen-quiz" class="screen">
+    <header class="quiz-top">
+      <button class="icon-btn" id="btn-back" aria-label="返回">‹</button>
+      <div class="quiz-title-wrap">
+        <div id="quiz-title" class="quiz-title">练习</div>
+        <div id="quiz-sub" class="quiz-sub">第 1 / 1 题</div>
+      </div>
+      <div class="quiz-score"><span id="quiz-score">0</span><small>分</small></div>
+      <button class="sheet-btn" id="btn-sheet" aria-label="展开所有题号">
+        <span class="sheet-btn-icon">▦</span><span class="sheet-btn-text">题号</span>
+      </button>
+    </header>
+    <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+    <main class="container quiz-container">
+      <article class="q-card" id="q-card">
+        <div class="q-meta">
+          <span class="badge" id="q-type">单选题</span>
+          <span class="q-chapter" id="q-chapter"></span>
+        </div>
+        <div class="q-stem" id="q-stem"></div>
+        <div class="options" id="q-options"></div>
+        <div class="feedback" id="q-feedback"></div>
+      </article>
+    </main>
+    <footer class="quiz-bottom">
+      <div class="quiz-bottom-inner">
+        <div class="bottom-hint" id="bottom-hint"></div>
+        <div class="bottom-btns">
+          <button class="nav-btn" id="btn-prev">‹ 上一题</button>
+          <button class="primary-btn" id="btn-main" hidden>确认答案</button>
+          <button class="primary-btn" id="btn-next">下一题 ›</button>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ============ 结果页 ============ -->
+  <section id="screen-result" class="screen">
+    <main class="container result-container">
+      <div class="result-card">
+        <div class="result-kicker" id="result-title">练习完成</div>
+        <div class="result-score"><span id="result-score">0</span><small id="result-total">/ 0</small></div>
+        <div class="result-sub" id="result-sub"></div>
+        <div class="result-metrics">
+          <div class="metric"><b id="result-acc">0%</b><span>正确率</span></div>
+          <div class="metric"><b id="result-right">0</b><span>答对</span></div>
+          <div class="metric"><b id="result-wrong">0</b><span>答错</span></div>
+          <div class="metric"><b id="result-time">0:00</b><span>用时</span></div>
+        </div>
+        <div class="result-actions">
+          <button class="primary-btn" id="btn-review-wrong" hidden>重做错题</button>
+          <button class="ghost-btn" id="btn-again">再来一次</button>
+          <button class="ghost-btn" id="btn-home">返回首页</button>
+        </div>
+      </div>
+      <div id="wrong-review-wrap" hidden>
+        <h2 class="mt">错题回顾</h2>
+        <div id="wrong-list"></div>
+      </div>
+    </main>
+  </section>
+
+</div>
+
+<!-- ============ 答题卡（所有题号） ============ -->
+<div class="sheet-mask" id="sheet-mask" hidden>
+  <div class="sheet" id="sheet" role="dialog" aria-label="答题卡">
+    <div class="sheet-head">
+      <div class="sheet-title">答题卡 <small id="sheet-progress"></small></div>
+      <button class="sheet-close" id="sheet-close" aria-label="关闭">×</button>
+    </div>
+    <div class="sheet-legend">
+      <span><i class="lg lg-correct"></i>答对</span>
+      <span><i class="lg lg-wrong"></i>答错</span>
+      <span><i class="lg lg-blank"></i>未答</span>
+      <span><i class="lg lg-cur"></i>当前</span>
+    </div>
+    <div class="sheet-grid" id="sheet-grid"></div>
+    <div class="sheet-foot" id="sheet-foot"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
